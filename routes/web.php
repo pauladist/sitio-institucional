@@ -1,13 +1,15 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\HomeController;
-use App\Http\Controllers\ContactController;
+use App\Http\Controllers\InicioController;
+use App\Http\Controllers\ServiciosController;
+use App\Http\Controllers\NosotrosController;
+use App\Http\Controllers\ContactoController;
 
-Route::get('/', [HomeController::class, 'inicio']);
+Route::get('/', [InicioController::class, 'index']);
 
-Route::get('/servicios', [HomeController::class, 'servicios']);
+Route::get('/servicios', [ServiciosController::class, 'index']);
 
-Route::get('/nosotros', [HomeController::class, 'nosotros']);
+Route::get('/nosotros', [NosotrosController::class, 'index']);
 
-Route::get('/contacto', [ContactController::class, 'contacto']);
+Route::get('/contacto', [ContactoController::class, 'index']);

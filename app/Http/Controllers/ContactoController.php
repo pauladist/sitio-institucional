@@ -2,9 +2,9 @@
 
 namespace App\Http\Controllers;
 
-class ContactController extends Controller
+class ContactoController extends Controller
 {
-    public function contacto()
+    public function index()
     {
         return view('contacto');
     }
